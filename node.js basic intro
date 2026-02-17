@@ -1,0 +1,5 @@
+Node is a runtime enviornment , 
+  a runtime is a system that :->
+  1. reads your file 
+  2 . excutes js 
+  3. provide extra power ( filesystems , network processes ) 
